@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Hooking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Hooking</h1>
+    <form action="" method="get">
+        <h3>Kérjük töltse ki az alábbi űrlapot a foglaláshoz!</h3>
+        <fieldset id="adatok">
+            <legend>Megrendelő adatai</legend>
+                <label for="v_nev">Vezetéknév</label>
+                <input type="text" name="v_nev" id="v_nev" maxlength="20" value="Családi neve">
+                <label for="k_nev">Keresztnév</label>
+                <input type="text" name="k_nev" id="k_nev" value="Keresztneve"> <br>
+                <label for="neme">Neme</label>
+                <input type="radio" name="neme" id="neme" value="">
+                <label for="neme">férfi</label>
+                <input type="radio" name="neme" id="neme" value="">
+                <label for="neme">nő</label> 
+        </fieldset>
+        <fieldset id="foglalas">
+            <legend>Foglalás</legend>
+                <label for="datum">Érkezés dátuma</label>
+                <input type="date" name="" id="datum"> <br>
+                <label for="hany_nap">Éjszakák száma</label> 
+                <input type="range" name="hany_nap" id="hany_nap" min="1" max="7" value="5"> <br>
+                <label for="etkezes">Étkezés</label>
+                <select name="etkezes" id="etkezes">
+                    <option value="">nincs</option>
+                    <option value="" selected>reggeli</option>
+                    <option value="">félpanzió</option>
+                    <option value="">teljes ellátás</option>
+                </select> <br>
+                <label for="szolgaltatas">Szolgáltatások</label>
+                <input type="checkbox" name="transzfer" id="transzfer">
+                <label for="transzfer">transzfer</label>
+                <input type="checkbox" name="erkezes" id="erkezes">
+                <label for="erkezes">késői érkezés</label>
+                <input type="checkbox" name="tavozas" id="tavozas">
+                <label for="tavozas">korai távozás</label>
+        </fieldset>
+        
+        <br>
+        <input type="submit" value="Elküld">
+    </form>
+</body>
+</html>

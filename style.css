@@ -1,0 +1,37 @@
+body {
+    background-color: gainsboro;
+}
+#adatok {
+    background-color: rgba(255, 255, 255, 0.774);
+    border-radius: 2%;
+    max-width: 600px;
+    padding-left: 25px;
+    margin-left: 50px;
+    border: 2px solid black;
+}
+#foglalas {
+    background-color: rgba(255, 255, 255, 0.774);
+    border-radius: 2%;
+    max-width: 600px;
+    padding-left: 25px;
+    margin-left: 50px;
+    border: 2px solid black;
+}
+legend {
+    background-color: rgba(255, 255, 255, 0.774);
+    border-radius: 15%;
+    text-decoration: underline;
+}
+input[type="submit"] {
+    margin-left: 50px;
+}
+input[type="submit"]:hover {
+    background-color: black;
+    color: white;
+}
+h1 {
+    text-align: center;
+}
+h3 {
+    margin-left: 50px;
+}
